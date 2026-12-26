@@ -1,0 +1,9 @@
+package abstractionconcepts;
+
+public class Car extends Vehicle{
+
+    @Override
+    public void start() {
+        System.out.println("Car starts using a key");
+    }
+}
